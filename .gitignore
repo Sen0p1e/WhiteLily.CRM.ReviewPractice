@@ -1,0 +1,14 @@
+## Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+TestResults/
+*.log
+*.bak
+*.mdf
+*.ldf
